@@ -44,7 +44,7 @@
    1) Register a custom cocktail
 
 
-### 3. Brief Introduction for features to be implemented
+### 3. Features to be implemented
    - Personalized Features to be implemented
    - User Auth
    - Add Filter : cocktails I can make with my ingredients, cocktails I have most of the ingredients for
