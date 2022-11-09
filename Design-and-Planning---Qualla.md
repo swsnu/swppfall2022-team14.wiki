@@ -1,5 +1,6 @@
 # Document Revision History
-	`Rev. 1.0 2022-10-24 - initial version`
+ - Rev. 1.0 2022-10-24 - initial version
+ - Rev. 1.1 2022-11-09 - Revised at the Sprint #3
 
 # System Architecture
 ![frontcomps](https://user-images.githubusercontent.com/88565572/198822812-8857f81d-f897-45bd-a38f-484b37ca8ba0.jpg)
@@ -12,13 +13,13 @@ There are 7 types of Web Front View, and 5 models in Backend Model.
 
 This is a ER diagram for backend schema model design
 
-![swpp22-team14-ER-ER drawio](https://user-images.githubusercontent.com/88565572/198822838-cf3981f6-d3a4-45e0-a037-49a7d5e6165a.png)
+<img width="518" alt="image" src="https://user-images.githubusercontent.com/43671432/200848511-18a7a472-4f4d-46a6-8b3a-7c3504e1f42d.png">
 
 There are 5 important Entities and 9 relations in the model. We have three important types: Standard, Custom, Ingredients. Standard and Custom are similar, so they generalize the cocktail model. The attributes of the Ingredient table are a little different, so we made them separately. Characteristic relation is Storage, which is implemented because what ingredients the user has is essential data of our service. Other tables and relations are similar to the general community database model.
 
 # Database Schema Model
 
-![swpp22-team14-ER-schema drawio](https://user-images.githubusercontent.com/88565572/198822842-002b44d6-38c3-46ec-8afb-a8821782cc8f.png)
+<img width="806" alt="image" src="https://user-images.githubusercontent.com/43671432/200848138-e66c848f-2395-4b35-901b-477765f94fd0.png">
 
 
 
@@ -222,7 +223,7 @@ This is a summary version of relations between components (detail version in nex
 
 This is a description of the essential API in our service. Models are DB schema table names.
 
-<img width="1275" alt="back" src="https://user-images.githubusercontent.com/88565572/198823084-8b3cbeaa-b19c-4018-bb72-a36ce2fee833.png">
+<img width="1278" alt="image" src="https://user-images.githubusercontent.com/43671432/200849160-a2b2b102-5a5d-4ece-9c4e-1092f4b0fc8a.png">
 
 
 
