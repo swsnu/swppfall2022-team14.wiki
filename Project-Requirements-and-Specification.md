@@ -80,7 +80,7 @@ When a user pushes the Login button on the top of the page.  <br/>
 Login Modal popup.  <br/>
 When the user puts the id/password and clicks the Login button.  <br/>
 Then the modal is closed with the user logged in.  <br/>
-### story 5 [ Sprint #4 ]
+### story 5 [ Sprint #3 ]
 * **Feature**: Go to mypage
 * **Actors**: User who wants to go mypage
 * **Precondition**: The user must be logged in.
@@ -129,7 +129,7 @@ When the user clicks the “search” button, the page should be reconstructed w
 * **Acceptance Test**:
 When a user selects some filter(ex. price, ingredients) and search word, and click the “search” button  <br/>
 Then the user should see a new list of cocktails/ingredients that match the filter  <br/>
-### story 2 [ Sprint #4 ]
+### story 2 [ Sprint #3 ]
 * **Feature**: Show my liquor
 * **Actors**: User who manages my liquor list
 * **Precondition**: The user must be on any page except the initial page & The user must be logged in.
@@ -139,7 +139,7 @@ When the user clicks the “my liquor” button, the my liquor sidebar should be
 * **Acceptance Test**:
 When the user clicks the “my liquor” button  <br/>
 Then the user should see my liquor list  <br/>
-### story 3 [ Sprint #2 ]
+### story 3 [ Sprint #3 ]
 * **Feature**: Upload custom recipe
 * **Actors**: Users who upload a custom recipe
 * **Precondition**: The user must be on any page except to initial page.  <br/>
@@ -150,7 +150,7 @@ When a user clicks the “upload recipe” button, the modal uploading recipe sh
 * **Acceptance Test**:
 When a user clicks the “upload recipe” button
 Then the user should see a new list of cocktails that match the filter
-### story 4 [ Sprint #4 ]
+### story 4 [ Sprint #3 ]
 * **Feature**: Show my page
 * **Actors**: Users who move to my page
 * **Precondition**: The user must be on the cocktail list page
@@ -208,7 +208,7 @@ When the user clicks a cocktail   <br/>
 * **Acceptance Test**:
 Then the user should see details of the cocktail   <br/>
 Detail ➝ name, info, price, rate, comment list etc…
-### story 2 [ Sprint #4 ]
+### story 2 [ Sprint #3 ]
 * **Feature**: Comment on Item
 * **Actors**: Users who communicate about item with others
 * **Precondition**: The user must be logged in
@@ -218,7 +218,7 @@ The page show list of comments   <br/>
 Users can communicate with others   <br/>
 * **Acceptance Test**:
 Users can create/edit/delete comments
-### story 3 [ Sprint #5 ]
+### story 3 [ Sprint #3 ]
 * **Feature**: Search by tags
 * **Actors**: Users who want search items by tag
 * **Precondition**: Item must have at least 1 tag
@@ -256,7 +256,7 @@ Remain current contents   <br/>
 Success the edit post, redirect to Item page
 
 ## My Page
-### Story 1 [ Sprint #5 ]
+### Story 1 [ Sprint #4 ]
 * **Feature**: Manage my liquor
 * **Actors**: Users who want to manage his/her ingredients he/she has
 * **Precondition**: The user has to be a registered user and logged in
@@ -279,7 +279,7 @@ The page displays a list of short descriptions of custom cocktails that a user h
 * **Acceptance Test**:
 When a user clicks the title of his/her custom cocktail, the page is redirected to the custom cocktail detail page.   <br/>
 When the user clicks on the ‘Add’ button, the page is redirected to custom cocktail upload page
-###  Story 3 [ Sprint #4 ]
+###  Story 3 [ Sprint #3 ]
 * **Feature**: List my comments
 * **Actors**: A user who wants to check a list of comments he/she has registered on cocktails
 * **Precondition**: The user has to be a registered user and logged in
