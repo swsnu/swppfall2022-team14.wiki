@@ -1,7 +1,8 @@
 # Project Requirements and specifications - Qualla(Team 14)
 
 ## Document Revision History
-	Rev. 1.0 2022-10-14 - initial version
+- Rev. 1.0 2022-10-14 - initial version
+- Rev. 1.1 2022-11-09 - Revised at the Sprint #3
 
 ## Project Abstract
 By using Qualla, people can make cocktails at home easily. Qualla is a cookbook of cocktail recipes. Using Qualla service, people can know what they need to prepare.. Additionally, the information of cocktails like ABV, price is provided with recipes. Secondly, Qualla is a community between cocktail lovers. After making cocktails with recipes on Qualla, people can share the thought that It would taste better to make it in other ways. Some users can comment on the custom recipes of others. They can communicate with each other for better recipes. Finally, Qualla recommends user fitted cocktails. When a user uploads their own ingredients, this service finds the cocktail that can be made with those ingredients or some additional ingredients. By using Qualla, get drunk with home-made cocktails. Try to be a “Qualla”.
@@ -99,12 +100,25 @@ The page has the “My store” float button on the right side.
 * **Acceptance Test**:
 When a user pushes the “My store” float button on the right side.  <br/>
 The subpage of my store should slide left.
+### story 7 [ Sprint #4 ]
+* **Feature**: List cocktails that can be made with my ingredients.
+* **Actors**: Users looking for cocktails that he/she can make right now with his/her ingredients
+* **Precondition**: The user must be on the standard cocktail page or custom cocktail page (init page)
+* **Trigger**: click 'find cocktails that can be made right now' button
+* **Scenario**:
+When the clicks on the 'find cocktails that can be made right now' button,
+the page should be redirected to a list page showing cocktails can be made with the user's ingredients
+* **Acceptance Test**:
+When a user pushes the My page button on the top of the page.  <br/>
+The user should be redirected to list page with the user's ingredients list params.
+
+
 
 ## Navigation Bar
 ### story 1 [ Sprint #2 ]
 * **Feature**: List new filtered cocktails/ingredients
 * **Actors**: Users looking for new filtered cocktails/ingredients
-* **Precondition**: The user must be on any page except to initial page
+* **Precondition**: The user must be on any page except initial page
 * **Trigger**: 
 Select one of standard cocktail, custom cocktail, and ingredient  <br/>
 Set the filter (and search word)  <br/>
@@ -125,7 +139,7 @@ When the user clicks the “my liquor” button, the my liquor sidebar should be
 * **Acceptance Test**:
 When the user clicks the “my liquor” button  <br/>
 Then the user should see my liquor list  <br/>
-## story 3 [ Sprint #2 ]
+### story 3 [ Sprint #2 ]
 * **Feature**: Upload custom recipe
 * **Actors**: Users who upload a custom recipe
 * **Precondition**: The user must be on any page except to initial page.  <br/>
@@ -136,7 +150,7 @@ When a user clicks the “upload recipe” button, the modal uploading recipe sh
 * **Acceptance Test**:
 When a user clicks the “upload recipe” button
 Then the user should see a new list of cocktails that match the filter
-## story 4 [ Sprint #4 ]
+### story 4 [ Sprint #4 ]
 * **Feature**: Show my page
 * **Actors**: Users who move to my page
 * **Precondition**: The user must be on the cocktail list page
@@ -147,6 +161,18 @@ When a user clicks the “my page” button, the url should be redirected to my 
 * **Acceptance Test**:
 When a user click the “my page” button   <br/>
 Then the user should see my page
+### story 5 [ Sprint #4 ]
+* **Feature**: List cocktails that can be made with my ingredients.
+* **Actors**: Users looking for cocktails that he/she can make right now with his/her ingredients
+* **Precondition**: The user must be on the standard cocktail page or custom cocktail page (init page)
+* **Trigger**: click 'find cocktails that can be made right now' button
+* **Scenario**:
+When the clicks on the 'find cocktails that can be made right now' button,
+the page should be redirected to a list page showing cocktails can be made with the user's ingredients
+* **Acceptance Test**:
+When a user pushes the My page button on the top of the page.  <br/>
+The user should be redirected to list page with the user's ingredients list params.
+
 
 ## Cocktail/Ingredient List Page
 ### story 1 [ Sprint #3 ]
