@@ -10,7 +10,6 @@ There are 7 types of Web Front View, and 5 models in Backend Model.
 
 
 # ER-diagram Model
-
 This is a ER diagram for backend schema model design
 
 <img width="518" alt="image" src="https://user-images.githubusercontent.com/43671432/200848511-18a7a472-4f4d-46a6-8b3a-7c3504e1f42d.png">
