@@ -246,6 +246,11 @@ use github assignee to make it easier to see who is currently doing tasks.
 <img width="611" alt="plan table" src="https://user-images.githubusercontent.com/88565572/198822978-c7ab3a3f-e357-4b46-9d60-c0a0feb93749.png">
 
 
+### Plan for sprint 4 - 2022. 11. 12
+All features planned to be implemented on sprint #3 were completely implemented. 
+The plan for Sprint 4 is as follows:
+![image](https://user-images.githubusercontent.com/43671432/201462787-454b294d-e933-4822-a6e9-2941ded3c25b.png)
+
 
 # Testing Plan
 
