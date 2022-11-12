@@ -2,7 +2,7 @@
 
 ## Document Revision History
 - Rev. 1.0 2022-10-14 - initial version
-- Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : User stories for Init page and Navigation Bar were added
+- Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : User stories for [Init Page](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-7--sprint-4-) and [Navigation Bar](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-5--sprint-4-) were added
 
 ## Project Abstract
 By using Qualla, people can make cocktails at home easily. Qualla is a cookbook of cocktail recipes. Using Qualla service, people can know what they need to prepare.. Additionally, the information of cocktails like ABV, price is provided with recipes. Secondly, Qualla is a community between cocktail lovers. After making cocktails with recipes on Qualla, people can share the thought that It would taste better to make it in other ways. Some users can comment on the custom recipes of others. They can communicate with each other for better recipes. Finally, Qualla recommends user fitted cocktails. When a user uploads their own ingredients, this service finds the cocktail that can be made with those ingredients or some additional ingredients. By using Qualla, get drunk with home-made cocktails. Try to be a “Qualla”.
