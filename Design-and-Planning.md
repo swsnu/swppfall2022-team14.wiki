@@ -1,6 +1,6 @@
 # Document Revision History
  - Rev. 1.0 2022-10-24 - initial version
- - Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : cocktail model attributes modified
+ - Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : cocktail model attributes modified, add planning for sprint 4
 
 # System Architecture
 ![frontcomps](https://user-images.githubusercontent.com/88565572/198822812-8857f81d-f897-45bd-a38f-484b37ca8ba0.jpg)
