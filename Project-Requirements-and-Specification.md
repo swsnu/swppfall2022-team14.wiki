@@ -100,7 +100,7 @@ The page has the “My store” float button on the right side.
 * **Acceptance Test**:
 When a user pushes the “My store” float button on the right side.  <br/>
 The subpage of my store should slide left.
-### story 7 [ Sprint #4 ]
+### <span style="color:red">story 7 [ Sprint #4 ]</span>
 * **Feature**: List cocktails that can be made with my ingredients.
 * **Actors**: Users looking for cocktails that he/she can make right now with his/her ingredients
 * **Precondition**: The user must be on the standard cocktail page or custom cocktail page (init page)
@@ -161,7 +161,7 @@ When a user clicks the “my page” button, the url should be redirected to my 
 * **Acceptance Test**:
 When a user click the “my page” button   <br/>
 Then the user should see my page
-### story 5 [ Sprint #4 ]
+### <span style="color:red">story 5 [ Sprint #4 ]</span>
 * **Feature**: List cocktails that can be made with my ingredients.
 * **Actors**: Users looking for cocktails that he/she can make right now with his/her ingredients
 * **Precondition**: The user must be on the standard cocktail page or custom cocktail page (init page)
