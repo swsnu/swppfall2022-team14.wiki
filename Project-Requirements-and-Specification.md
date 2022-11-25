@@ -2,6 +2,8 @@
 ## Document Revision History
 - Rev. 1.0 2022-10-14 - initial version
 - Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : User stories for [Init Page](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-7--sprint-4-) and [Navigation Bar](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-5--sprint-4-) were added. Sprint labels for some user stories implemented in advance were modified.
+- Rev. 1.2 2022-11-25 - Revised at the Sprint #4 : User stories for [Rating system](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-4--sprint-4-) 
+and [My Bookmark](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-5--sprint-4-) 
 
 ## Project Abstract
 By using Qualla, people can make cocktails at home easily. Qualla is a cookbook of cocktail recipes. Using Qualla service, people can know what they need to prepare.. Additionally, the information of cocktails like ABV, price is provided with recipes. Secondly, Qualla is a community between cocktail lovers. After making cocktails with recipes on Qualla, people can share the thought that It would taste better to make it in other ways. Some users can comment on the custom recipes of others. They can communicate with each other for better recipes. Finally, Qualla recommends user fitted cocktails. When a user uploads their own ingredients, this service finds the cocktail that can be made with those ingredients or some additional ingredients. By using Qualla, get drunk with home-made cocktails. Try to be a “Qualla”.
@@ -221,12 +223,22 @@ Users can create/edit/delete comments
 * **Feature**: Search by tags
 * **Actors**: Users who want search items by tag
 * **Precondition**: Item must have at least 1 tag
-* **Trigger**: Click the tag div
+**Trigger**: Click the tag div
 * **Scenario**:
 A user wants to search items with same tag
 * **Acceptance Test**:
 Redirect to List page   <br/>
 List items which include the tag
+### story 4 [ Sprint #5 ]
+* **Feature**: Rate on Item
+* **Actors**: Users who rate the cocktail
+* **Precondition**: The user must be logged in
+* **Trigger**: input rate number and click rate button
+* **Scenario**:
+Users can communicate with others   <br/>
+* **Acceptance Test**:
+The average of this cocktail in screen is changed
+
 
 ## Upload & Edit Page
 ### story 1 [ Sprint #2 ]
@@ -295,6 +307,18 @@ When a user clicks the comment, the page is redirected to the cocktail detail pa
 * **Trigger**: User clicks on the “manage personal information” Button on Mypage
 * **Scenario**:
 The page displays nickname, email, one line introduction, and profile picture of the user
+* **Acceptance Test**:
+When the user clicks edit icon on the right side of nickname and one line introduction, the content field is changed to input field    <br/>
+The user can edit those information using input field and confirm button   <br/>
+When the user clicks the 'image upload’ icon under the profile picture, a window for uploading profile image is opened. The user can post/modify profile    picture with this modal.   <br/>
+When the user clicks the ‘edit password’ button, a window for verification is opened. The user can change password after verification.
+###  Story 5 [ Sprint #4 ]
+* **Feature**: List Bookmark cocktails
+* **Actors**: Service user who wants to see my bookmark cocktails
+* **Precondition**: The user has to be a registered user and logged in
+* **Trigger**: User clicks on the “my bookmark” Button on Mypage
+* **Scenario**:
+The page displays the list of cocktails that the user bookmark
 * **Acceptance Test**:
 When the user clicks edit icon on the right side of nickname and one line introduction, the content field is changed to input field    <br/>
 The user can edit those information using input field and confirm button   <br/>
