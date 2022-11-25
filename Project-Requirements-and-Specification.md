@@ -2,7 +2,7 @@
 ## Document Revision History
 - Rev. 1.0 2022-10-14 - initial version
 - Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : User stories for [Init Page](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-7--sprint-4-) and [Navigation Bar](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-5--sprint-4-) were added. Sprint labels for some user stories implemented in advance were modified.
-- Rev. 1.2 2022-11-25 - Revised at the Sprint #4 : User stories for [Rating system](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-4--sprint-4-) 
+- Rev. 1.2 2022-11-25 - Revised at the Sprint #4 : User stories for [Rating system](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-4--sprint-5-) 
 and [My Bookmark](https://github.com/swsnu/swppfall2022-team14/wiki/Project-Requirements-and-Specification#story-5--sprint-4-) 
 
 ## Project Abstract
