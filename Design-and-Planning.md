@@ -1,7 +1,8 @@
 # Document Revision History
  - Rev. 1.0 2022-10-24 - initial version
  - Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : [cocktail model attributes modified](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#er-diagram-model)(add type1, type2), [add planning for sprint 4](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#plan-for-sprint-4---2022-11-12)
-
+ - Rev. 1.2 2022-11-25 - Revised at the Sprint #4 : [add planning for sprint 5](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#plan-for-sprint-5---2022-11-25)
+, [Integration of Bookmark Method to PUT](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#backend-design)
 # System Architecture
 ![frontcomps](https://user-images.githubusercontent.com/88565572/198822812-8857f81d-f897-45bd-a38f-484b37ca8ba0.jpg)
 
@@ -222,7 +223,7 @@ This is a summary version of relations between components (detail version in nex
 
 This is a description of the essential API in our service. Models are DB schema table names.
 
-<img width="1278" alt="image" src="https://user-images.githubusercontent.com/43671432/200849160-a2b2b102-5a5d-4ece-9c4e-1092f4b0fc8a.png">
+<img width="1278" alt="image" src="https://user-images.githubusercontent.com/66145493/204080259-47a538f0-a26b-46bc-94c2-8a7424721fa2.png">
 
 
 
@@ -248,7 +249,11 @@ use github assignee to make it easier to see who is currently doing tasks.
 ### Plan for sprint 4 - 2022. 11. 12
 All features planned to be implemented on sprint #3 were completely implemented. 
 The plan for Sprint 4 is as follows:
-![image](https://user-images.githubusercontent.com/43671432/201462787-454b294d-e933-4822-a6e9-2941ded3c25b.png)
+![image](https://user-images.githubusercontent.com/43671432/201462787-454b294d-e933-4822-a6e9-2941ded3c25b.png) <br/>
+
+### Plan for sprint 5 - 2022. 11. 25
+The plan for Spring 5 is as follows:  <br/>
+![image](https://user-images.githubusercontent.com/66145493/204080046-01453732-8477-43df-9a32-2164097bdab0.png)
 
 
 # Testing Plan
