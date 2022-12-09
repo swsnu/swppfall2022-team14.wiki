@@ -3,6 +3,8 @@
  - Rev. 1.1 2022-11-09 - Revised at the Sprint #3 : [cocktail model attributes modified](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#er-diagram-model)(add type1, type2), [add planning for sprint 4](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#plan-for-sprint-4---2022-11-12)
  - Rev. 1.2 2022-11-25 - Revised at the Sprint #4 : [add planning for sprint 5](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#plan-for-sprint-5---2022-11-25)
 , [Integration of Bookmark Method to PUT](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#backend-design)
+ - Rev. 1.3 2022-12-10 - Revised at the Sprint #5 : [update planning for sprint 5](https://github.com/swsnu/swppfall2022-team14/wiki/Design-and-Planning#plan-for-sprint-5---2022-11-25)
+
 # System Architecture
 ![frontcomps](https://user-images.githubusercontent.com/88565572/198822812-8857f81d-f897-45bd-a38f-484b37ca8ba0.jpg)
 
@@ -252,8 +254,8 @@ The plan for Sprint 4 is as follows:
 ![image](https://user-images.githubusercontent.com/43671432/201462787-454b294d-e933-4822-a6e9-2941ded3c25b.png) <br/>
 
 ### Plan for sprint 5 - 2022. 11. 25
-The plan for Spring 5 is as follows:  <br/>
-![image](https://user-images.githubusercontent.com/66145493/204080046-01453732-8477-43df-9a32-2164097bdab0.png)
+All main features have been completed except for filter expansion. The remaining sub-functions will be carried out before the poster session. <br/>
+![image](https://user-images.githubusercontent.com/76851886/206738007-04dba1e9-7568-4653-88ef-3bcb325291a5.png)
 
 
 # Testing Plan
@@ -279,4 +281,5 @@ We will test our user story without humans in the loop to perform the actions. S
 
 - Acceptance & Integration: Travis CI
 - Deploy: Github Actions
+[Qualla](https://qualla.site/)
 
